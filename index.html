@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admiral Casino Night Mystery: privacy policy and support</title>
+<meta name="description" content="Admiral Casino Night Mystery is a hidden object game for iPhone. It collects no data. Read the privacy policy or contact support.">
+<meta name="theme-color" content="#06152e">
+<meta property="og:title" content="Admiral Casino Night Mystery">
+<meta property="og:description" content="A hidden object game for iPhone. Privacy policy and support.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/icon-256.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/gilda.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Gilda;src:url(assets/gilda.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Josefin;src:url(assets/josefin-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Josefin;src:url(assets/josefin-600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--navy:#06152e;--blue:#0a3470;--deep:#071d42;--gold:#ffd000;--cyan:#20c8ff;--ivory:#f4f1e8;--mist:#b7c6e2;--gut:clamp(20px,5vw,72px);--goldg:linear-gradient(#ffe773,#ffd000 50%,#e09a00)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{background:var(--navy);color:var(--ivory);font:400 1.1875rem/1.6 Josefin,"Century Gothic",sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Gilda,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(2.3rem,5vw,3.9rem)}
+p{text-wrap:pretty}
+img{display:block;max-width:100%;height:auto}
+ul,ol{list-style:none;padding:0}
+a{color:var(--gold);text-underline-offset:.22em;text-decoration-thickness:1px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:4px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;z-index:30;background:var(--gold);color:var(--navy);padding:12px 18px}
+.skip:focus{left:12px;top:12px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:var(--gut)}
+
+.top{position:sticky;top:0;z-index:20;background:rgba(5,17,38,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .wrap{display:flex;align-items:center;gap:26px;min-height:64px}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;color:var(--ivory);text-decoration:none;font:400 1.3rem/1 Gilda,Georgia,serif}
+.brand img{width:36px;height:36px;border-radius:9px}
+.top nav{display:flex;gap:4px}
+.top nav a{color:var(--mist);text-decoration:none;padding:13px 12px 9px;white-space:nowrap}
+.top nav a:hover{color:var(--gold)}
+
+.hero{position:relative;background:radial-gradient(70% 80% at 74% 42%,#0c3f88 0,rgba(10,52,112,.55) 38%,transparent 72%),linear-gradient(#071a3a,var(--navy))}
+#sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:clamp(32px,6vw,96px);align-items:center;padding-block:clamp(36px,5vw,64px) clamp(56px,7vw,96px)}
+h1{font-size:clamp(3.9rem,9.6vw,8.2rem);line-height:.92;letter-spacing:-.02em;background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.24em;margin-left:-.04em}
+.lead{font-size:1.4rem;line-height:1.5;max-width:29ch;margin-top:12px}
+.calm{color:var(--mist);max-width:38ch;margin-top:16px}
+.btn{display:inline-block;margin-top:32px;background:var(--goldg);color:var(--navy);font-weight:600;text-decoration:none;padding:19px 30px 14px;border-radius:16px;box-shadow:0 10px 34px rgba(255,190,0,.24);transition:transform .15s}
+.btn:active{transform:scale(.97)}
+
+.scene{min-width:0}
+.room{--x:50%;--y:52%;position:relative;aspect-ratio:780/900;border-radius:300px 300px 20px 20px;overflow:hidden;box-shadow:0 0 0 2px #c99718,0 0 0 9px #071a3a,0 0 0 10px rgba(255,208,0,.5),0 30px 70px rgba(0,0,0,.4);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.layer{position:absolute;inset:0}
+.layer>img:first-child{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.o{position:absolute;transform:translate(-50%,-50%);filter:drop-shadow(0 6px 6px rgba(0,0,0,.6))}
+.dark{filter:brightness(.26) saturate(.85);transition:filter 1.6s}
+.tint{position:absolute;inset:0;background:#0d3c8c;mix-blend-mode:screen;opacity:.34;transition:opacity 1.6s;pointer-events:none}
+.done .tint{opacity:0}
+.js .lit{filter:brightness(1.45);-webkit-mask-image:radial-gradient(circle 150px at var(--x) var(--y),#000 25%,rgba(0,0,0,.6) 58%,transparent);mask-image:radial-gradient(circle 150px at var(--x) var(--y),#000 25%,rgba(0,0,0,.6) 58%,transparent)}
+.glow{position:absolute;inset:0;background:radial-gradient(circle 170px at var(--x) var(--y),rgba(255,224,140,.2),transparent);pointer-events:none}
+.done .dark{filter:brightness(1.3)}
+.done .lit,.done .glow{opacity:0;transition:opacity 1.6s}
+.spot{position:absolute;width:max(48px,12%);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%}
+.spot:focus-visible{border-radius:50%;outline-offset:0}
+.tray{position:relative;z-index:1;display:flex;align-items:center;gap:18px;margin-top:26px}
+.tray ul{display:flex;gap:8px}
+.tray li{width:clamp(42px,11vw,52px);aspect-ratio:1;border-radius:14px;background:#041025;box-shadow:inset 0 0 0 1px rgba(183,198,226,.2);padding:7px;transition:box-shadow .3s}
+.tray li img{filter:brightness(0);opacity:.55}
+.tray li.got{box-shadow:inset 0 0 0 1.5px var(--gold)}
+.tray li.got img{filter:none;opacity:1}
+.tray p{line-height:1.3;color:var(--mist);font-size:1.05rem}
+.fly{position:fixed;z-index:40;pointer-events:none}
+
+.screens{padding-block:clamp(72px,9vw,128px) clamp(64px,8vw,110px);background:linear-gradient(var(--navy),#082a5c 55%,var(--navy));overflow:hidden}
+.screens h2{text-align:center}
+.reel{position:relative;height:clamp(500px,60vw,650px);margin-top:44px;perspective:1500px;touch-action:pan-y;cursor:grab}
+.reel li{position:absolute;left:50%;top:0;height:100%;aspect-ratio:574/1272;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .6s}
+.phone{display:block;height:100%;width:100%;padding:0;border-radius:clamp(40px,5vw,54px);border:3px solid #d9e2f2;outline:7px solid #05080f;outline-offset:-9px;background:#05080f;overflow:hidden;box-shadow:0 34px 70px rgba(0,5,20,.65)}
+.phone img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.phone:focus-visible{outline:4px solid var(--cyan);outline-offset:5px}
+.cap{display:flex;justify-content:center;align-items:center;gap:clamp(12px,3vw,34px);margin-top:36px;text-align:center}
+.cap div{width:min(330px,56vw);min-height:6.2rem}
+.cap h3{font-size:1.7rem;margin-bottom:8px}
+.cap p{color:var(--mist);line-height:1.4}
+.arrow{flex:none;width:54px;height:54px;border-radius:50%;box-shadow:inset 0 0 0 1.5px rgba(255,208,0,.55);display:grid;place-items:center;color:var(--gold)}
+.arrow:hover{background:rgba(255,208,0,.12)}
+
+.trail{padding-block:clamp(64px,8vw,110px)}
+.trail .intro{max-width:44ch;margin:18px 0 64px;color:var(--mist)}
+.path{position:relative;max-width:900px;margin:0 auto}
+.path svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.path path{fill:none;stroke-linecap:round;stroke-width:3}
+.path .way{stroke:rgba(183,198,226,.35);stroke-dasharray:1 12}
+.path .run{stroke:var(--gold);filter:drop-shadow(0 0 7px rgba(255,208,0,.7))}
+.path li{position:relative;display:flex;align-items:center;gap:clamp(18px,4vw,40px);margin-bottom:-18px}
+.path li:nth-child(even){flex-direction:row-reverse;text-align:right}
+.path li img{flex:none;width:clamp(124px,22vw,216px);border-radius:50%;box-shadow:0 0 0 4px var(--gold),0 0 44px rgba(255,208,0,.32);transition:filter .7s,box-shadow .7s}
+.path h3{font-size:clamp(1.55rem,3.6vw,2.5rem)}
+.path li p{color:var(--mist);margin-top:8px;line-height:1.35}
+.path li div{transition:opacity .7s}
+.path li.shut img{filter:grayscale(1) brightness(.5) sepia(1) hue-rotate(182deg) saturate(2.6);box-shadow:0 0 0 4px #2b4c86}
+.path li.shut div{opacity:.6}
+
+.shelf{padding-block:clamp(56px,7vw,96px);overflow:hidden;background:linear-gradient(var(--navy),#0a3470 60%,var(--deep))}
+.shelf p{max-width:32ch;font:400 clamp(1.7rem,3.6vw,2.7rem)/1.25 Gilda,Georgia,serif;margin-bottom:48px}
+.row{display:flex;gap:clamp(18px,3vw,44px);width:max-content;will-change:transform}
+.row img{width:clamp(84px,11vw,136px)}
+.row+.row{margin-top:30px}
+
+.policy{background:var(--deep);padding-block:clamp(48px,6vw,80px) clamp(72px,9vw,128px)}
+.date{color:var(--mist);margin-top:16px}
+.short{font-size:clamp(1.4rem,2.5vw,1.8rem);line-height:1.45;max-width:46ch;margin:32px 0 60px}
+.policy section{display:grid;grid-template-columns:minmax(0,300px) minmax(0,64ch);gap:14px clamp(24px,5vw,80px);padding-block:32px;border-top:1px solid rgba(183,198,226,.18)}
+.policy h3{font-size:1.6rem;line-height:1.2;color:var(--gold)}
+.policy section div>*+*{margin-top:14px}
+.policy ul{list-style:disc;padding-left:1.2em}
+.policy ul::marker{color:var(--gold)}
+.policy li+li{margin-top:6px}
+
+.door{position:relative;isolation:isolate;background:var(--navy);overflow:hidden}
+.door .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);align-items:center;gap:clamp(28px,5vw,72px);padding-block:clamp(56px,7vw,96px)}
+.door .wrap>img{border-radius:20px;width:100%}
+.door p{max-width:40ch;margin-top:20px;color:var(--mist)}
+.mail{display:inline-block;margin-top:26px;font:400 clamp(1.25rem,2.4vw,1.7rem)/1.3 Gilda,Georgia,serif;overflow-wrap:anywhere}
+footer{background:var(--deep);color:var(--mist);padding-block:28px;font-size:1rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+
+@media(max-width:900px){
+.hero .wrap,.door .wrap{grid-template-columns:minmax(0,1fr)}
+.scene{width:100%;max-width:500px;margin-inline:auto}
+.policy section{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:520px){
+body{font-size:1.125rem}
+.top .wrap{gap:8px}.brand{font-size:1.15rem;gap:9px}.brand img{width:32px;height:32px}
+.top nav{gap:0}.top nav a{padding-inline:8px}.top nav a:last-child{margin-right:-8px}
+.lead{font-size:1.25rem;margin-top:8px}.btn{margin-top:24px}
+.tray{flex-direction:column;align-items:flex-start;gap:12px}
+.path li{margin-bottom:6px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#privacy">Skip to the privacy policy</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top"><img src="assets/icon-256.png" alt="" width="256" height="256">Admiral Casino Night Mystery</a>
+<nav aria-label="Page"><a href="#privacy">Privacy</a><a href="#support">Support</a></nav>
+</div></header>
+<main id="top">
+
+<div class="hero"><canvas id="sky" aria-hidden="true"></canvas><div class="wrap">
+<div>
+<h1>Admiral Casino Night Mystery</h1>
+<p class="lead">A hidden object game for iPhone, set in a resort where every guest has gone.</p>
+<p class="calm">It collects no data. No account, no ads, no tracking.</p>
+<a class="btn" href="#privacy">Read the privacy policy</a>
+</div>
+<div class="scene">
+<div class="room" id="room">
+<div class="layer lit" id="lit"><img src="assets/room.webp" alt="A dark blue lounge with a sofa, a piano and a chandelier" width="780" height="1000" draggable="false"><img class="o" data-id="handbag" src="assets/obj-handbag.webp" alt="" width="240" height="240" style="left:34%;top:59.5%;width:11%"><img class="o" data-id="golden-goblet" src="assets/obj-golden-goblet.webp" alt="" width="240" height="240" style="left:86.5%;top:45.5%;width:8.5%"><img class="o" data-id="pocket-watch" src="assets/obj-pocket-watch.webp" alt="" width="240" height="240" style="left:38%;top:73.5%;width:9.5%"><img class="o" data-id="golden-key" src="assets/obj-golden-key.webp" alt="" width="240" height="240" style="left:13%;top:87%;width:10%"><img class="o" data-id="golden-crown" src="assets/obj-golden-crown.webp" alt="" width="240" height="240" style="left:77%;top:68.5%;width:10.5%"></div>
+<div class="glow"></div>
+<button class="spot" data-id="handbag" data-name="Luxury handbag" style="left:34%;top:59.5%" aria-label="Something on the sofa"></button><button class="spot" data-id="golden-goblet" data-name="Golden goblet" style="left:86.5%;top:45.5%" aria-label="Something on the piano"></button><button class="spot" data-id="pocket-watch" data-name="Royal pocket watch" style="left:38%;top:73.5%" aria-label="Something on the low table"></button><button class="spot" data-id="golden-key" data-name="Golden key" style="left:13%;top:87%" aria-label="Something on the carpet"></button><button class="spot" data-id="golden-crown" data-name="Golden crown" style="left:77%;top:68.5%" aria-label="Something on the red armchair"></button>
+</div>
+<div class="tray"><ul id="tray"><li data-id="handbag"><img src="assets/obj-handbag.webp" alt="Luxury handbag" width="240" height="240"></li><li data-id="golden-goblet"><img src="assets/obj-golden-goblet.webp" alt="Golden goblet" width="240" height="240"></li><li data-id="pocket-watch"><img src="assets/obj-pocket-watch.webp" alt="Royal pocket watch" width="240" height="240"></li><li data-id="golden-key"><img src="assets/obj-golden-key.webp" alt="Golden key" width="240" height="240"></li><li data-id="golden-crown"><img src="assets/obj-golden-crown.webp" alt="Golden crown" width="240" height="240"></li></ul><p id="say" role="status">Move the light and tap the five things hidden here.</p></div>
+</div>
+</div></div>
+
+<section class="screens" aria-labelledby="h-s">
+<h2 id="h-s">Inside the game</h2>
+<ul class="reel" id="reel"><li><button class="phone" data-t="The main menu" data-d="Pick up where you stopped, or open the Daily Mystery." aria-label="The main menu"><img src="assets/screen-menu.webp" alt="Main menu with Play, Continue Adventure and six sections" width="574" height="1272" draggable="false" loading="lazy"></button></li><li><button class="phone" data-t="The map" data-d="Seven locations. Each one opens after the last." aria-label="The map"><img src="assets/screen-map.webp" alt="Map of locations joined by a dotted path" width="574" height="1272" draggable="false" loading="lazy"></button></li><li><button class="phone" data-t="The collection" data-d="Twenty pieces to find, sorted into families." aria-label="The collection"><img src="assets/screen-collection.webp" alt="Hidden Objects screen with two of twenty pieces found" width="574" height="1272" draggable="false" loading="lazy"></button></li><li><button class="phone" data-t="Your bag" data-d="Everything you have found so far." aria-label="Your bag"><img src="assets/screen-bag.webp" alt="Bag with a Royal Pocket Watch and a Golden Crown" width="574" height="1272" draggable="false" loading="lazy"></button></li><li><button class="phone" data-t="Pause" data-d="Set the music and sounds, or save and leave." aria-label="Pause"><img src="assets/screen-pause.webp" alt="Pause menu over a quest in progress" width="574" height="1272" draggable="false" loading="lazy"></button></li></ul>
+<div class="cap">
+<button class="arrow" id="prev" aria-label="Previous screen"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4 7 11l7 7"/></svg></button>
+<div aria-live="polite"><h3 id="ct"></h3><p id="cd"></p></div>
+<button class="arrow" id="next" aria-label="Next screen"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 4 7 7-7 7"/></svg></button>
+</div>
+</section>
+
+<section class="trail" aria-labelledby="h-t"><div class="wrap">
+<h2 id="h-t">Follow the trail</h2>
+<p class="intro">The owner of the Midnight Resort vanished on the night it was due to reopen. She left clues in seven places, and each one leads to the next.</p>
+<ol class="path" id="path"><li><img src="assets/loc-hall.webp" alt="" width="420" height="420" loading="lazy"><div><h3>Midnight Hall</h3><p>Where the night begins</p></div></li><li><img src="assets/loc-hotel.webp" alt="" width="420" height="420" loading="lazy"><div><h3>Grand Hotel</h3><p>Every guest checked out but one</p></div></li><li><img src="assets/loc-vault.webp" alt="" width="420" height="420" loading="lazy"><div><h3>Golden Vault</h3><p>Locked from the inside</p></div></li><li><img src="assets/loc-boulevard.webp" alt="" width="420" height="420" loading="lazy"><div><h3>Neon Boulevard</h3><p>The city that kept the secret</p></div></li><li><img src="assets/loc-lounge.webp" alt="" width="420" height="420" loading="lazy"><div><h3>Royal VIP Lounge</h3><p>By invitation only</p></div></li><li><img src="assets/loc-garden.webp" alt="" width="420" height="420" loading="lazy"><div><h3>Mystery Garden</h3><p>Something is buried here</p></div></li><li><img src="assets/loc-lost.webp" alt="" width="420" height="420" loading="lazy"><div><h3>The Lost Hall</h3><p>Beneath the resort</p></div></li></ol>
+</div></section>
+
+<section class="shelf" aria-label="The collection">
+<div class="wrap"><p>Twenty pieces of her collection are hidden along the way. They were meant to be found.</p></div>
+<div class="row" data-dir="-1" aria-hidden="true"><img src="assets/obj-ancient-coin.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-cigarette-case.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-diamond-ring.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-ace.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-crown.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-key.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-handbag.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-mystery-token.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-pocket-watch.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-silver-lighter.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-ancient-coin.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-cigarette-case.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-diamond-ring.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-ace.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-crown.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-key.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-handbag.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-mystery-token.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-pocket-watch.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-silver-lighter.webp" alt="" width="240" height="240" loading="lazy"></div>
+<div class="row" data-dir="1" aria-hidden="true"><img src="assets/obj-bracelet.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-crystal-glass.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-emerald-necklace.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-chip.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-goblet.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-medallion.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-lucky-card.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-perfume.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-silver-chip.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-vintage-camera.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-bracelet.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-crystal-glass.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-emerald-necklace.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-chip.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-goblet.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-golden-medallion.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-lucky-card.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-perfume.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-silver-chip.webp" alt="" width="240" height="240" loading="lazy"><img src="assets/obj-vintage-camera.webp" alt="" width="240" height="240" loading="lazy"></div>
+</section>
+
+<div class="policy" id="privacy"><div class="wrap">
+<h2>Privacy policy</h2>
+<p class="date">In effect from December 30, 2026</p>
+<p class="short">Admiral Casino Admiral Casino Night Mystery does not collect any data about you. It has no account, no advertising, no analytics and no tracking. What you do in the game is saved on your iPhone.</p>
+<section><h3>What stays on your iPhone</h3><div><p>The game saves three things in its own storage on your device:</p><ul><li>your progress: quests, stars, Golden Tokens, achievements, found objects and settings</li><li>the detective name you type in your profile</li><li>the profile photo you choose</li></ul><p>None of it is sent to us. We have no server that could receive it.</p></div></section><section><h3>Camera</h3><div><p>If you allow it, the camera takes a picture for your detective profile. The game keeps the picture you confirm and uses the camera for nothing else.</p></div></section><section><h3>Photos</h3><div><p>If you allow it, the game shows your recent photos so you can pick one for your profile, and saves your detective card to your library when you ask. You can give access to selected photos only. If a photo you pick is stored in iCloud, iOS downloads it for you.</p><p>You can change camera and photo access at any time in the iPhone Settings app. The quests work without either.</p></div></section><section><h3>Sharing your detective card</h3><div><p>The card shows your name, photo, rank and finds. It leaves your phone only when you tap Share and choose where it goes. From then on, the app or person you sent it to is responsible for it.</p></div></section><section><h3>Services run by Apple</h3><div><p>Apple handles the App Store download and, if you use them, iPhone and iCloud backups, which can include the data saved by the game. If you have chosen to share analytics with developers in your iPhone settings, Apple may send us crash reports that do not identify you. <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> covers all of this.</p></div></section><section><h3>Deleting your data</h3><div><p>The reset option in the game’s Settings erases your progress. To remove your photo, open your profile and choose Remove Photo. Deleting the game from your iPhone removes your progress, name and photo together. Cards you saved to your photo library stay there until you delete them.</p></div></section><section><h3>Money and age</h3><div><p>Some rooms look like a casino, but nothing can be bet or won. Golden Tokens are earned by playing, have no cash value and cannot be bought.</p><p>The game collects no personal data from anyone, and that includes children.</p></div></section><section><h3>Links and this website</h3><div><p>The Credits screen links to the authors of the 3D models and to their license. Those pages open outside the game and follow their own policies.</p><p>This page sets no cookies and has no analytics. It is hosted on GitHub Pages, and GitHub may log visitors’ IP addresses for security, as its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> explains.</p></div></section><section><h3>Changes</h3><div><p>If the game starts to handle data differently, this page will change before that version is released, and the date at the top will change with it.</p></div></section>
+</div></div>
+
+<section class="door" id="support" aria-labelledby="h-d"><div class="wrap">
+<div><h2 id="h-d">Support</h2>
+<p>Stuck on a lock, found a bug or have a question about your privacy? Write to us, and tell us your iPhone model and the location you were in.</p>
+<a class="mail" href="mailto:baalmer0729@icloud.com?subject=Night%20Mystery">baalmer0729@icloud.com</a></div>
+<img src="assets/club.webp" alt="The entrance of the Admiral Casino Night Mystery Club at night" width="780" height="640" loading="lazy">
+</div></section>
+</main>
+<footer><div class="wrap"><span>Admiral Casino Night Mystery for iPhone</span><span>Authors of the 3D models are listed in the game, under Settings, Credits.</span></div></footer>
+
+<script>
+(function(){
+var d=document,$=function(s){return d.querySelector(s)},all=function(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))};
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+d.documentElement.classList.add('js');
+
+var room=$('#room'),lit=$('#lit'),dark=lit.cloneNode(true),say=$('#say'),touched=false,found=0,seen=true;
+dark.id='';dark.className='layer dark';dark.setAttribute('aria-hidden','true');all('img',dark).forEach(function(i){i.alt=''});
+room.insertBefore(dark,lit);
+var tint=d.createElement('div');tint.className='tint';room.insertBefore(tint,lit);
+function aim(x,y){room.style.setProperty('--x',x+'px');room.style.setProperty('--y',y+'px')}
+function at(e){var r=room.getBoundingClientRect();touched=true;aim(e.clientX-r.left,e.clientY-r.top)}
+room.addEventListener('pointermove',at);room.addEventListener('pointerdown',at);
+room.addEventListener('pointerleave',function(){setTimeout(function(){touched=false},2500)});
+new IntersectionObserver(function(e){seen=e[0].isIntersecting}).observe(room);
+var bx=.5,by=.55;
+if(calm)aim(room.clientWidth*.42,room.clientHeight*.66);
+else (function drift(t){
+  if(seen&&!touched&&found<5){var tx=.5+.34*Math.sin(t/2900),ty=.62+.2*Math.sin(t/2100+1);bx+=(tx-bx)*.05;by+=(ty-by)*.05;aim(bx*room.clientWidth,by*room.clientHeight)}
+  requestAnimationFrame(drift)})(0);
+var lines=['','One found. Four to go.','Two found. Three to go.','Three found. Two to go.','Four found. One left.','All five found, and the lights are on. The other fifteen are in the game.'];
+all('.spot').forEach(function(b){
+  b.addEventListener('focus',function(){if(b.matches(':focus-visible')){touched=true;aim(b.offsetLeft,b.offsetTop)}});
+  b.addEventListener('click',function(){
+    var id=b.dataset.id,src=$('#lit .o[data-id="'+id+'"]'),slot=$('#tray li[data-id="'+id+'"]'),a=src.getBoundingClientRect(),z=slot.firstChild.getBoundingClientRect();
+    all('.o[data-id="'+id+'"]').forEach(function(o){o.remove()});
+    var nextBtn=b.nextElementSibling||b.previousElementSibling,had=d.activeElement===b&&b.matches(':focus-visible');b.remove();
+    if(had&&nextBtn&&nextBtn.classList.contains('spot'))nextBtn.focus();
+    found++;say.textContent=lines[found];
+    function land(){slot.classList.add('got');if(found===5)room.classList.add('done')}
+    if(calm||!src.animate)return land();
+    src.className='fly';src.removeAttribute('style');src.style.left=a.left+'px';src.style.top=a.top+'px';src.style.width=a.width+'px';d.body.appendChild(src);
+    src.animate([{transform:'none'},{transform:'translateY(-34px) scale(1.7) rotate(-8deg)',offset:.35},{transform:'translate('+(z.left-a.left+(z.width-a.width)/2)+'px,'+(z.top-a.top+(z.height-a.height)/2)+'px) scale('+z.width/a.width+')'}],{duration:850,easing:'ease-in-out'}).onfinish=function(){src.remove();land()};
+  });
+});
+
+var items=all('#reel li'),n=items.length,cur=0;
+function show(i){cur=(i+n)%n;
+  items.forEach(function(li,k){var o=((k-cur+n+2)%n)-2,m=Math.abs(o),s=Math.sign(o);
+    li.style.transform='translateX(-50%) translateX('+s*(m===1?92:m===2?166:0)+'%) translateZ('+-m*150+'px) rotateY('+-s*(m?24+m*5:0)+'deg)';
+    li.style.zIndex=5-m;li.style.opacity=m===2?.55:1;li.firstChild.setAttribute('aria-current',m?'false':'true')});
+  var b=items[cur].firstChild;$('#ct').textContent=b.dataset.t;$('#cd').textContent=b.dataset.d}
+var sx=null,moved=false,reel=$('#reel');
+items.forEach(function(li,k){li.firstChild.addEventListener('click',function(){if(!moved)show(k)})});
+$('#prev').onclick=function(){show(cur-1)};$('#next').onclick=function(){show(cur+1)};
+reel.addEventListener('pointerdown',function(e){sx=e.clientX;moved=false});
+addEventListener('pointerup',function(e){if(sx===null)return;var x=e.clientX-sx;sx=null;if(Math.abs(x)>40){moved=true;show(cur+(x<0?1:-1));setTimeout(function(){moved=false},50)}});
+addEventListener('pointercancel',function(){sx=null});
+show(0);
+
+var path=$('#path'),stops=all('li',path),NS='http://www.w3.org/2000/svg',svg=d.createElementNS(NS,'svg'),way=d.createElementNS(NS,'path'),run=d.createElementNS(NS,'path'),ys=[],len=0;
+way.setAttribute('class','way');run.setAttribute('class','run');svg.appendChild(way);svg.appendChild(run);svg.setAttribute('aria-hidden','true');
+var host=d.createElement('li');host.setAttribute('role','presentation');host.style.cssText='position:absolute;inset:0;margin:0;display:block';host.appendChild(svg);path.insertBefore(host,path.firstChild);
+var cuts=[];
+function lay(){
+  var r=path.getBoundingClientRect(),p=stops.map(function(li){var b=li.querySelector('img').getBoundingClientRect();return[b.left-r.left+b.width/2,b.top-r.top+b.height/2]});
+  ys=p.map(function(q){return q[1]});cuts=[0];
+  var s='M'+p[0];for(var i=1;i<p.length;i++){var a=p[i-1],b=p[i],m=(a[1]+b[1])/2;s+='C'+a[0]+','+m+' '+b[0]+','+m+' '+b;way.setAttribute('d',s);cuts.push(way.getTotalLength())}
+  run.setAttribute('d',s);len=cuts[cuts.length-1];run.style.strokeDasharray=len+1;scroll()}
+var rows=all('.row'),shelf=$('.shelf');
+function scroll(){
+  if(calm){run.style.strokeDashoffset=0;return}
+  var y=innerHeight*.62-path.getBoundingClientRect().top,g=0;
+  for(var i=1;i<ys.length;i++){var k=Math.min(1,Math.max(0,(y-ys[i-1])/(ys[i]-ys[i-1])));g+=k*(cuts[i]-cuts[i-1])}
+  run.style.strokeDashoffset=len+1-g;run.style.opacity=g>1?1:0;
+  stops.forEach(function(li,i){li.classList.toggle('shut',y<ys[i]-10)});
+  var q=shelf.getBoundingClientRect();
+  if(q.top<innerHeight&&q.bottom>0){var t=(innerHeight-q.top)/(innerHeight+q.height);rows.forEach(function(w){var h=w.scrollWidth/2;w.style.transform='translateX('+(w.dataset.dir<0?-t*h*.45:-h*.5+t*h*.45)+'px)'})}}
+var tick=false;addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(function(){tick=false;scroll()})}},{passive:true});
+addEventListener('resize',lay);addEventListener('load',lay);if(d.fonts)d.fonts.ready.then(lay);lay();
+
+var c=$('#sky'),x=c.getContext('2d'),st=[];
+function sky(){var w=c.clientWidth,h=c.clientHeight,k=Math.min(2,devicePixelRatio||1);c.width=w*k;c.height=h*k;x.setTransform(k,0,0,k,0,0);st=[];var o=c.getBoundingClientRect(),z=all('.hero h1,.hero .lead,.hero .calm,.hero .tray p').map(function(e){var r=e.getBoundingClientRect();return[r.left-o.left-6,r.top-o.top-6,r.right-o.left+6,r.bottom-o.top+6]});for(var i=0;i<w*h/9000;i++){var a=Math.random()*w,b=Math.pow(Math.random(),1.6)*h;if(!z.some(function(q){return a>q[0]&&a<q[2]&&b>q[1]&&b<q[3]}))st.push([a,b,Math.random()*1.1+.4,Math.random()*6.3])}draw(0)}
+function draw(t){x.clearRect(0,0,c.width,c.height);st.forEach(function(s){x.globalAlpha=.3+.35*Math.sin(t/1300+s[3]);x.fillStyle='#dfe9ff';x.beginPath();x.arc(s[0],s[1],s[2],0,7);x.fill()})}
+sky();addEventListener('resize',sky);if(d.fonts)d.fonts.ready.then(sky);
+if(!calm)(function f(t){if(scrollY<innerHeight*1.2)draw(t);requestAnimationFrame(f)})(0);
+})();
+</script>
+</body>
+</html>
